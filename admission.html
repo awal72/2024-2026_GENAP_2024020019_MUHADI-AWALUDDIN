@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran | Kampus Universitas Handayani</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo"><h2>Kampus Universitas Handayani</h2></div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="about.html">Tentang</a></li>
+                    <li><a href="programs.html">Program Studi</a></li>
+                    <li><a href="news.html">Berita & Acara</a></li>
+                    <li><a href="gallery.html">Galeri</a></li>
+                    <li><a href="contact.html">Kontak</a></li>
+                    <li><a href="admission.html" class="active">Pendaftaran</a></li>
+                </ul>
+                <div class="menu-toggle">☰</div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container"><h1>Pendaftaran Mahasiswa Baru</h1></div>
+    </section>
+
+    <section class="content">
+        <div class="container">
+            <h2>Prosedur Pendaftaran</h2>
+            <ol class="steps">
+                <li>Isi formulir dengan data yang benar</li>
+                <li>Unggah dokumen persyaratan</li>
+                <li>Konfirmasi pembayaran pendaftaran</li>
+                <li>Mengikuti ujian masuk / seleksi</li>
+                <li>Pengumuman kelulusan & daftar ulang</li>
+            </ol>
+            <h2>Formulir Pendaftaran</h2>
+            <form id="admissionForm">
+                <div class="grid-2">
+                    <div class="form-group"><label>Nama Lengkap</label><input type="text" class="form-control" required></div>
+                    <div class="form-group"><label>NISN</label><input type="text" class="form-control" required></div>
+                    <div class="form-group"><label>TTL</label><input type="text" class="form-control" required></div>
+                    <div class="form-group"><label>Jenis Kelamin</label><select class="form-control"><option>Laki-laki</option><option>Perempuan</option></select></div>
+                    <div class="form-group"><label>Email</label><input type="email" class="form-control" required></div>
+                    <div class="form-group"><label>No. HP</label><input type="tel" class="form-control" required></div>
+                </div>
+                <div class="form-group"><label>Pilihan Prodi</label><select class="form-control">
+                    <option>Teknik Informatika</option>
+                    <option>Manajemen</option>
+                    <option>Akuntansi</option>
+                    <option>Teknik Sipil</option>
+                    <option>Ilmu Komunikasi</option>
+                    <option>Psikologi</option>
+                </select></div>
+                <div class="form-group"><label>Alamat</label><textarea class="form-control" rows="3" required></textarea></div>
+                <button type="submit" class="btn btn-lg">Daftar Sekarang</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container"><p>&copy; 2026 Kampus Universitas Handayani | Email: adnan@handayani.ac.id</p></div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
